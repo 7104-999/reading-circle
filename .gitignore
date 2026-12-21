@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.db
+*.db-*
+*.sqlite*
+*.epub
+*.pdf
+*.mobi
+*.azw*
+*.docx
+*.mp4
+*.webm
